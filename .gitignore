@@ -1,0 +1,9 @@
+node_modules/
+.expo/
+dist/
+web-build/
+.DS_Store
+
+# scripts usados só para montar os documentos
+gerar-documento/
+gerar-documentos/
